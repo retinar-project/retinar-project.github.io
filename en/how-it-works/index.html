@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');if(location.hash.length>1&&location.hash!=='#static')document.documentElement.classList.add('hd-anchor');addEventListener('load',function(){setTimeout(function(){if(!window.Retinar)document.documentElement.classList.remove('js')},3000)})</script>
+<title>How it works · Retinar</title>
+<meta name="description" content="A screening workflow that does not depend on an on-site ophthalmologist: the technician captures, the AI prioritizes at-risk cases and the ophthalmologist reports remotely.">
+<link rel="canonical" href="https://retinar.com.ar/en/how-it-works/">
+<link rel="alternate" hreflang="en" href="https://retinar.com.ar/en/how-it-works/">
+<link rel="alternate" hreflang="es" href="https://retinar.com.ar/como-funciona/">
+<link rel="alternate" hreflang="x-default" href="https://retinar.com.ar/como-funciona/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Retinar">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How it works · Retinar">
+<meta property="og:description" content="A screening workflow that does not depend on an on-site ophthalmologist: the technician captures, the AI prioritizes at-risk cases and the ophthalmologist reports remotely.">
+<meta property="og:url" content="https://retinar.com.ar/en/how-it-works/">
+<meta property="og:image" content="https://retinar.com.ar/assets/img/web/og-retinar-1200.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+
+
+
+  <script>
+    
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+
+      window.gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied'
+      });
+    
+
+    
+      window.disableHubSpotCookieBanner = true;
+      window._hsp = window._hsp || [];
+    
+
+    window.retinarAnalytics = {
+      measurementId: "G-837F132VX0",
+      hubspotPortalId: "51221728",
+      storageKey: 'retinar_analytics_consent'
+    };
+  </script>
+
+
+<link rel="preload" href="/assets/design-system/fonts/IBMPlexSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" as="image" imagesrcset="/assets/img/web/paciente-mentonera-480.webp 480w, /assets/img/web/paciente-mentonera-960.webp 960w, /assets/img/web/paciente-mentonera-1600.webp 1600w" imagesizes="(max-width: 980px) 100vw, 45vw" fetchpriority="high">
+<link rel="stylesheet" href="/assets/css/retinar.css">
+<script src="/assets/js/retinar.js" defer></script>
+</head>
+<body data-layout="retinar">
+<a class="skip" href="#contenido">Skip to content</a>
+<header class="hd" data-header>
+  <div class="wrap hd-bar">
+    <a class="wm" href="/en/">
+      <img src="/assets/img/web/retinar-logo-93.webp" srcset="/assets/img/web/retinar-logo-93.webp 1x, /assets/img/web/retinar-logo-186.webp 2x" width="93" height="30" alt="Retinar" loading="lazy" decoding="async">
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/en/how-it-works/" aria-current="page">How it works</a>
+      <a href="/en/evidence/">Evidence</a>
+      <a href="/en/case-studies/">Case studies</a>
+      <a href="/en/resources/">Resources</a>
+      <a href="/en/about/">About</a>
+      <a href="/en/blog/">Blog</a>
+    </nav>
+    <p class="lang"><span class="lang-cur" aria-current="true">EN</span> <span aria-hidden="true">/</span> <a href="/como-funciona/" hreflang="es"><span lang="es">ES</span><span class="sr-only" lang="en"> · View the site in Spanish</span></a></p>
+    <a class="btn btn-a hd-cta" href="/en/contact/">Request a demo <span class="ar"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+</span></a>
+    <button class="hd-menu" type="button" aria-expanded="false" aria-controls="menu-movil" data-menu-toggle data-label-open="Menu" data-label-close="Close">
+      <span class="hd-menu-i hd-menu-open"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+</span>
+      <span class="hd-menu-i hd-menu-close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>
+</span>
+      <span class="hd-menu-t">Menu</span>
+    </button>
+  </div>
+  <div class="hd-panel" id="menu-movil" data-menu-panel>
+    <div class="wrap">
+      <nav aria-label="Main">
+        <a href="/en/how-it-works/" aria-current="page">How it works</a>
+        <a href="/en/evidence/">Evidence</a>
+        <a href="/en/case-studies/">Case studies</a>
+        <a href="/en/resources/">Resources</a>
+        <a href="/en/about/">About</a>
+        <a href="/en/blog/">Blog</a>
+      </nav>
+      <p class="lang"><span class="lang-cur" aria-current="true">EN</span> <span aria-hidden="true">/</span> <a href="/como-funciona/" hreflang="es"><span lang="es">ES</span><span class="sr-only" lang="en"> · View the site in Spanish</span></a></p>
+      <a class="btn btn-a" href="/en/contact/">Request a demo <span class="ar"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="contenido" tabindex="-1">
+  <section class="band dark hero-page has-img" data-block="hero-page" id="hero">
+  <div class="wrap hp-g">
+    <div class="hp-t"><span class="kick" data-r>How it works</span>
+      <h1 class="h-l" data-r>A screening workflow that does not require an on-site ophthalmologist</h1><p class="lead" data-r>Retinar simplifies your screening strategy by separating image capture from interpretation. A technician captures the image, AI prioritizes cases that need review, and an ophthalmologist reports only the at-risk cases. Your team gains time while your patients gain access to an additional service.</p>
+      <div class="cta" data-r>
+        <a class="btn btn-a" href="/en/contact/">Request a demo <span class="ar"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+</span></a><a class="btn btn-o" href="/en/resources/">Technical specifications</a>
+      </div>
+    </div>
+    <div class="hp-img" data-r><picture><img src="/assets/img/web/paciente-mentonera-960.webp" srcset="/assets/img/web/paciente-mentonera-480.webp 480w, /assets/img/web/paciente-mentonera-960.webp 960w, /assets/img/web/paciente-mentonera-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 45vw" width="1600" height="1200" alt="Patient resting her chin on the fundus camera during image capture" fetchpriority="high" decoding="async">
+</picture></div>
+  </div>
+</section>
+
+
+  <section class="light band" data-block="story-steps" id="circuito" data-story>
+  <div class="wrap">
+    <span class="kick">Clinical workflow</span>
+    <h2 class="h-l" data-r>Complete screening in a single workflow</h2>
+    <div class="story">
+      <div class="steps">
+        <div class="rail"><i data-story-rail></i></div>
+        <article class="step on" data-i="0">
+          <span class="n">Step 01 · Care site</span>
+          <h3>Patient and encounter registration</h3>
+          <p>The technician registers the patient in Retinar once using a minimum data set. On future visits, only changed information needs updating. A permanent record provides access to prior studies and changes over time.</p><p class="step-note">All you need is an internet connection.</p>
+          <div class="mob"><picture><source type="image/avif" srcset="/assets/img/web/captura-480.avif 480w, /assets/img/web/captura-960.avif 960w, /assets/img/web/captura-1600.avif 1600w" sizes="90vw"><img src="/assets/img/web/captura-960.webp" srcset="/assets/img/web/captura-480.webp 480w, /assets/img/web/captura-960.webp 960w, /assets/img/web/captura-1600.webp 1600w" sizes="90vw" width="3206" height="2404" alt="Capturing the fundus image with the fundus camera" loading="lazy" decoding="async">
+</picture></div>
+        </article>
+        <article class="step" data-i="1">
+          <span class="n">Step 02 · Care site + Retinar</span>
+          <h3>Image capture with real-time quality control</h3>
+          <p>Patient images are captured with one of more than 40 compatible fundus cameras operated by technical staff at your site. Our automated quality control checks focus, lighting, and framing before the patient leaves the chair.</p><p class="step-note">This step prevents repeat visits: if an image is not usable, it is retaken immediately.</p>
+          <div class="mob"><picture><source type="image/avif" srcset="/assets/img/web/qc-480.avif 480w, /assets/img/web/qc-960.avif 960w, /assets/img/web/qc-1200.avif 1200w" sizes="90vw"><img src="/assets/img/web/qc-960.webp" srcset="/assets/img/web/qc-480.webp 480w, /assets/img/web/qc-960.webp 960w, /assets/img/web/qc-1200.webp 1200w" sizes="90vw" width="1200" height="953" alt="Automated image quality control" loading="lazy" decoding="async">
+</picture></div>
+        </article>
+        <article class="step" data-i="2">
+          <span class="n">Step 03 · AI screening</span>
+          <h3>Risk classification and worklist prioritization</h3>
+          <p>The model grades retinopathy and flags referable cases, achieving 98.9% sensitivity and 90.2% specificity in an Argentine multicenter cohort. The reading worklist is prioritized by risk: urgent cases are reviewed first, while non-urgent cases follow your preferred criteria.</p><p class="step-note">Our AI does not replace the ophthalmologist; it prioritizes and assists. Diagnostic responsibility always remains with the physician.</p>
+          <div class="mob"><picture><img src="/assets/img/web/ia-960.webp" srcset="/assets/img/web/ia-480.webp 480w, /assets/img/web/ia-960.webp 960w, /assets/img/web/ia-1600.webp 1600w" sizes="90vw" width="2640" height="1720" alt="AI-based risk classification" loading="lazy" decoding="async">
+</picture></div>
+        </article>
+        <article class="step" data-i="3">
+          <span class="n">Step 04 · Ophthalmologist</span>
+          <h3>Remote review and signed report</h3>
+          <p>Ophthalmologists designated by your institution, or physicians in the Retinar network, validate the findings and issue a report in under 10 minutes of active reading time, including recommended next steps and follow-up timing.</p><p class="step-note">A signed PDF report is generated for the patient and stored in the system so it can be downloaded and added to the electronic health record.</p>
+          <div class="mob"><picture><source type="image/avif" srcset="/assets/img/web/informe-480.avif 480w, /assets/img/web/informe-960.avif 960w, /assets/img/web/informe-1600.avif 1600w" sizes="90vw"><img src="/assets/img/web/informe-960.webp" srcset="/assets/img/web/informe-480.webp 480w, /assets/img/web/informe-960.webp 960w, /assets/img/web/informe-1600.webp 1600w" sizes="90vw" width="2864" height="1610" alt="Report issued by the ophthalmologist" loading="lazy" decoding="async">
+</picture></div>
+        </article>
+      </div>
+      <div class="dev" aria-hidden="true">
+        <div class="screen">
+          <div class="shot on"><picture><source type="image/avif" srcset="/assets/img/web/captura-480.avif 480w, /assets/img/web/captura-960.avif 960w, /assets/img/web/captura-1600.avif 1600w" sizes="(max-width: 980px) 90vw, 66vw"><img src="/assets/img/web/captura-960.webp" srcset="/assets/img/web/captura-480.webp 480w, /assets/img/web/captura-960.webp 960w, /assets/img/web/captura-1600.webp 1600w" sizes="(max-width: 980px) 90vw, 66vw" width="3206" height="2404" alt="" loading="lazy" decoding="async">
+</picture></div>
+          <div class="shot"><picture><source type="image/avif" srcset="/assets/img/web/qc-480.avif 480w, /assets/img/web/qc-960.avif 960w, /assets/img/web/qc-1200.avif 1200w" sizes="(max-width: 980px) 90vw, 66vw"><img src="/assets/img/web/qc-960.webp" srcset="/assets/img/web/qc-480.webp 480w, /assets/img/web/qc-960.webp 960w, /assets/img/web/qc-1200.webp 1200w" sizes="(max-width: 980px) 90vw, 66vw" width="1200" height="953" alt="" loading="lazy" decoding="async">
+</picture></div>
+          <div class="shot"><picture><img src="/assets/img/web/ia-960.webp" srcset="/assets/img/web/ia-480.webp 480w, /assets/img/web/ia-960.webp 960w, /assets/img/web/ia-1600.webp 1600w" sizes="(max-width: 980px) 90vw, 66vw" width="2640" height="1720" alt="" loading="lazy" decoding="async">
+</picture></div>
+          <div class="shot"><picture><source type="image/avif" srcset="/assets/img/web/informe-480.avif 480w, /assets/img/web/informe-960.avif 960w, /assets/img/web/informe-1600.avif 1600w" sizes="(max-width: 980px) 90vw, 66vw"><img src="/assets/img/web/informe-960.webp" srcset="/assets/img/web/informe-480.webp 480w, /assets/img/web/informe-960.webp 960w, /assets/img/web/informe-1600.webp 1600w" sizes="(max-width: 980px) 90vw, 66vw" width="2864" height="1610" alt="" loading="lazy" decoding="async">
+</picture></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <section class="soft band" data-block="phases" id="implementacion">
+  <div class="wrap">
+    <span class="kick">Implementation</span>
+    <h2 class="h-l" data-r>Four phases from pilot to routine use</h2><p class="lead phases-lead" data-r>We help you move from contract signing to routine use of Retinar in seven weeks.</p>
+    <dl class="ph-stats" data-r>
+      <div><dt>7 <span>weeks</span></dt><dd>From contract signing to routine use</dd></div>
+      <div><dt>20 <span>patients</span></dt><dd>Small-scale pilot, credited if you purchase a package</dd></div>
+    </dl>
+    <div class="phases" style="--ph-n:4" data-on-view>
+      <div class="ph-rail" aria-hidden="true"><i></i></div>
+      <ol>
+        <li>
+          <span class="ph-n">01</span>
+          <span class="ph-when">Week 1</span>
+          <h3>Assessment</h3>
+          <p>We help you map the best pathway for your patients and assess the equipment and resources available for implementation.</p>
+        </li>
+        <li>
+          <span class="ph-n">02</span>
+          <span class="ph-when">Weeks 2–3</span>
+          <h3>Setup and launch</h3>
+          <p>We provide training materials and personalized technical support so your team can become confident using the system.</p>
+        </li>
+        <li>
+          <span class="ph-n">03</span>
+          <span class="ph-when">Weeks 4–6</span>
+          <h3>Small-scale pilot</h3>
+          <p>You test Retinar with 20 real patients to evaluate the full experience. If you then purchase a screening package, the pilot cost is credited.</p>
+        </li>
+        <li>
+          <span class="ph-n">04</span>
+          <span class="ph-when">Week 7</span>
+          <h3>Ready to scale</h3>
+          <p>Purchase a screening package based on your institution's expected patient volume and operate routinely for at least one year.</p>
+        </li>
+      </ol>
+    </div>
+    <div class="ph-lists">
+      <div class="ph-list dark" data-r>
+        <h3>What Retinar provides</h3>
+        <ul>
+          <li>A complete AI-assisted screening platform</li>
+          <li>Training for staff who operate the platform</li>
+          <li>A network of reading ophthalmologists, if your institution needs one</li>
+          <li>Real-time operational analytics for your network</li>
+          <li>Direct communication with patients</li>
+        </ul>
+      </div>
+      <div class="ph-list" data-r>
+        <h3>What you will need to get started</h3>
+        <ul>
+          <li>A non-mydriatic fundus camera</li>
+          <li>A stable internet connection where the camera is located</li>
+          <li>Technical staff assigned to image capture</li>
+          <li>An ophthalmologist to issue reports, or one provided by Retinar</li>
+          <li>A referral pathway for treating positive cases</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section class="light band" id="compatibilidad" aria-labelledby="compat-title">
+    <div class="wrap compat">
+      <div class="compat-h">
+        <span class="kick">Architecture and integration</span>
+        <h2 class="h-l" id="compat-title" data-r>A solution that works with your existing infrastructure</h2>
+        <p class="lead" data-r>You do not need to replace your fundus camera or patient management system. Retinar is compatible with fundus cameras and lets you download results for upload to the electronic health record.</p>
+      </div>
+      <p class="compat-fig" data-r><b data-count="40" data-pre="+">+40</b><span>More than 40 compatible fundus camera models</span></p>
+      <dl class="compat-g">
+        <div data-r><dt>Equipment</dt><dd>More than 40 compatible mydriatic and non-mydriatic fundus camera models. If you already have one, it will most likely work without modification.</dd></div>
+        <div data-r><dt>Images</dt><dd>Export images from the fundus camera as JPEG files, then drag and drop them into our interface.</dd></div>
+        <div data-r><dt>Electronic health record</dt><dd>The study and report can be downloaded as PDFs and attached to the patient's electronic health record.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="dark band" data-block="feature-split" id="llave-en-mano">
+  <div class="wrap api">
+    <div>
+      <span class="kick">Turnkey solution</span>
+      <h2 class="h-l" data-r>Do you need a fundus camera? We can help with that too</h2>
+      <p class="lead" data-r>We work with medical equipment suppliers to make sure you have everything needed to begin screening your population at competitive market prices.</p>
+      <div class="feat">
+      </div>
+    </div>
+    <div class="ph-frame" data-r>
+      <picture><source type="image/avif" srcset="/assets/img/web/captura-480.avif 480w, /assets/img/web/captura-960.avif 960w, /assets/img/web/captura-1600.avif 1600w" sizes="(max-width: 980px) 100vw, 55vw"><img class="px" data-parallax src="/assets/img/web/captura-960.webp" srcset="/assets/img/web/captura-480.webp 480w, /assets/img/web/captura-960.webp 960w, /assets/img/web/captura-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 55vw" width="3206" height="2404" alt="Fundus image capture with a Topcon camera" loading="lazy" decoding="async">
+</picture>
+    </div>
+  </div>
+</section>
+
+
+  <section class="soft end band" data-block="cta-final" id="cierre">
+  <div class="wrap">
+    <h2 data-r>Would you like to see the complete workflow with real cases?</h2>
+    <p class="lead" data-r>Book a demo and we will show you how it works.</p>
+    <div class="cta" data-r>
+      <a class="btn btn-a mag" href="/en/contact/">Request a demo <span class="ar"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+</span></a>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+
+
+<footer class="ft-b">
+  <div class="wrap">
+    <div class="ft-g">
+      <div class="ft-brand">
+        <a class="wm" href="/en/">
+          <img src="/assets/img/web/retinar-logo-93.webp" srcset="/assets/img/web/retinar-logo-93.webp 1x, /assets/img/web/retinar-logo-186.webp 2x" width="93" height="30" alt="Retinar" loading="lazy" decoding="async">
+        </a>
+        <p>AI teleophthalmology for diabetic-retinopathy screening. Retinar SAS, Argentina.</p>
+        <p class="ft-motto">Seeing is preventing.</p>
+        <a class="ft-mail" href="mailto:info@retinar.com.ar"><span class="ft-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+</span>info@retinar.com.ar</a>
+        <ul class="ft-social" aria-label="Social media">
+          <li><a href="https://www.linkedin.com/company/retinar" target="_blank" rel="noopener noreferrer" aria-label="Retinar on LinkedIn"><span class="ft-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7"/><path d="M8 7v.01"/><path d="M12 17v-4a2 2 0 0 1 4 0v4"/><path d="M12 10v7"/></svg>
+</span>LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/retinararg/" target="_blank" rel="noopener noreferrer" aria-label="Retinar on Instagram"><span class="ft-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/></svg>
+</span>Instagram</a></li>
+        </ul>
+      </div>
+      <nav class="ft-col" aria-labelledby="ft-col-1">
+        <h2 class="ft-h" id="ft-col-1">Solutions</h2>
+        <a href="/en/solutions/hospitals/">Public hospitals</a>
+        <a href="/en/solutions/primary-care/">Primary care</a>
+        <a href="/en/solutions/clinics/">Clinics</a>
+        <a href="/en/solutions/outreach-programs/">Outreach programs</a>
+      </nav>
+      <nav class="ft-col" aria-labelledby="ft-col-2">
+        <h2 class="ft-h" id="ft-col-2">Platform</h2>
+        <a href="/en/how-it-works/">How it works</a>
+        <a href="/en/evidence/">Clinical evidence</a>
+        <a href="/en/case-studies/">Case studies</a>
+        <a href="/en/resources/">Resources</a>
+      </nav>
+      <nav class="ft-col" aria-labelledby="ft-col-3">
+        <h2 class="ft-h" id="ft-col-3">Company</h2>
+        <a href="/en/about/">About</a>
+        <a href="/en/blog/">Blog</a>
+        <a href="/en/faq/">FAQ</a>
+        <a href="/en/contact/">Contact</a>
+      </nav>
+    </div>
+    <div class="ft-l">
+      <p>Retinar SAS · Tax ID 30-71892218-2 · San Francisco 1678, Tandil, Buenos Aires · Data hosted in Argentina under Law 25,326</p>
+      <ul class="ft-legal" aria-label="Legal">
+        <li><a href="/en/privacy/">Privacy</a></li>
+        <li><a href="/en/terms/">Terms</a></li>
+        <li><button type="button" class="ft-cookies" data-analytics-consent-settings>Cookie preferences</button></li>
+        <li>© 2026</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+  
+  <aside
+    class="cookie-consent"
+    data-cookie-consent
+    role="dialog"
+    aria-labelledby="cookie-consent-title"
+    aria-describedby="cookie-consent-description"
+    hidden
+  >
+    <div class="cookie-consent-copy">
+      <h2 id="cookie-consent-title">Measurement cookies</h2>
+      <p id="cookie-consent-description">
+        We use Google Analytics and HubSpot to understand which pages are visited, attribute inquiries, and improve the site. They are only enabled if you accept.
+        <a href="/en/privacy/">View privacy policy</a>
+      </p>
+    </div>
+    <div class="cookie-consent-actions">
+      <button class="cookie-consent-button cookie-consent-button-secondary" type="button" data-analytics-reject>
+        Reject
+      </button>
+      <button class="cookie-consent-button cookie-consent-button-primary" type="button" data-analytics-accept>
+        Accept measurement
+      </button>
+    </div>
+  </aside>
+
+
+
+
+
+
+  <script>
+    (function () {
+  var config = window.retinarAnalytics;
+  if (!config || (!config.measurementId && !config.hubspotPortalId)) return;
+
+  var banner = document.querySelector('[data-cookie-consent]');
+  var acceptButton = document.querySelector('[data-analytics-accept]');
+  var rejectButton = document.querySelector('[data-analytics-reject]');
+  var settingsButtons = document.querySelectorAll('[data-analytics-consent-settings]');
+  var googleAnalyticsLoaded = false;
+  var hubspotLoaded = false;
+
+  function getStoredChoice() {
+    try {
+      return window.localStorage.getItem(config.storageKey);
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function storeChoice(choice) {
+    try {
+      window.localStorage.setItem(config.storageKey, choice);
+    } catch (error) {
+      // La elección sigue aplicándose durante la página actual si el almacenamiento no está disponible.
+    }
+  }
+
+  function setAnalyticsConsent(granted) {
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('consent', 'update', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: granted ? 'granted' : 'denied'
+    });
+  }
+
+  function loadGoogleAnalytics() {
+    if (!config.measurementId || googleAnalyticsLoaded || typeof window.gtag !== 'function') return;
+    googleAnalyticsLoaded = true;
+
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(config.measurementId);
+    document.head.appendChild(script);
+
+    window.gtag('js', new Date());
+    window.gtag('config', config.measurementId, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+
+  function loadHubSpot() {
+    if (!config.hubspotPortalId || hubspotLoaded) return;
+    hubspotLoaded = true;
+
+    window._hsq = window._hsq || [];
+    window._hsq.push(['doNotTrack', { track: true }]);
+
+    if (document.getElementById('hs-script-loader')) return;
+
+    var script = document.createElement('script');
+    script.id = 'hs-script-loader';
+    script.async = true;
+    script.defer = true;
+    script.src = 'https://js.hs-scripts.com/' + encodeURIComponent(config.hubspotPortalId) + '.js';
+    document.head.appendChild(script);
+  }
+
+  function setHubSpotConsent(granted) {
+    if (!config.hubspotPortalId) return;
+    window._hsp = window._hsp || [];
+    window._hsp.push([
+      'setHubSpotConsent',
+      {
+        analytics: granted,
+        advertisement: false,
+        functionality: false
+      }
+    ]);
+  }
+
+  function removeAnalyticsCookies() {
+    var hostname = window.location.hostname;
+    document.cookie.split(';').forEach(function (cookie) {
+      var name = cookie.split('=')[0].trim();
+      if (name !== '_ga' && name.indexOf('_ga_') !== 0) return;
+
+      document.cookie = name + '=; Max-Age=0; path=/; SameSite=Lax';
+      if (hostname) {
+        document.cookie = name + '=; Max-Age=0; path=/; domain=' + hostname + '; SameSite=Lax';
+        document.cookie = name + '=; Max-Age=0; path=/; domain=.' + hostname + '; SameSite=Lax';
+      }
+    });
+  }
+
+  function removeHubSpotCookies() {
+    var hubspotCookieNames = [
+      '__hstc',
+      'hubspotutk',
+      '__hssc',
+      '__hssrc',
+      '__hs_initial_opt_in',
+      'messagesUtk'
+    ];
+    var hostname = window.location.hostname;
+
+    document.cookie.split(';').forEach(function (cookie) {
+      var name = cookie.split('=')[0].trim();
+      if (hubspotCookieNames.indexOf(name) === -1) return;
+
+      document.cookie = name + '=; Max-Age=0; path=/; SameSite=Lax';
+      if (hostname) {
+        document.cookie = name + '=; Max-Age=0; path=/; domain=' + hostname + '; SameSite=Lax';
+        document.cookie = name + '=; Max-Age=0; path=/; domain=.' + hostname + '; SameSite=Lax';
+      }
+    });
+
+    window._hsp = window._hsp || [];
+    window._hsp.push(['revokeCookieConsent']);
+    window._hsq = window._hsq || [];
+    window._hsq.push(['doNotTrack']);
+  }
+
+  function showBanner(shouldFocus) {
+    if (!banner) return;
+    banner.hidden = false;
+    if (shouldFocus && acceptButton) acceptButton.focus();
+  }
+
+  function hideBanner() {
+    if (banner) banner.hidden = true;
+  }
+
+  function acceptAnalytics() {
+    storeChoice('granted');
+    setAnalyticsConsent(true);
+    setHubSpotConsent(true);
+    loadGoogleAnalytics();
+    loadHubSpot();
+    hideBanner();
+  }
+
+  function rejectAnalytics() {
+    storeChoice('denied');
+    setAnalyticsConsent(false);
+    removeAnalyticsCookies();
+    removeHubSpotCookies();
+    setHubSpotConsent(false);
+    hideBanner();
+  }
+
+  if (acceptButton) acceptButton.addEventListener('click', acceptAnalytics);
+  if (rejectButton) rejectButton.addEventListener('click', rejectAnalytics);
+
+  settingsButtons.forEach(function (button) {
+    button.addEventListener('click', function (event) {
+      event.preventDefault();
+      showBanner(true);
+    });
+  });
+
+  var storedChoice = getStoredChoice();
+  if (storedChoice === 'granted') {
+    setAnalyticsConsent(true);
+    setHubSpotConsent(true);
+    loadGoogleAnalytics();
+    loadHubSpot();
+  } else if (storedChoice === 'denied') {
+    setAnalyticsConsent(false);
+    removeAnalyticsCookies();
+    removeHubSpotCookies();
+    setHubSpotConsent(false);
+  } else if (storedChoice !== 'denied') {
+    showBanner(false);
+  }
+})();
+
+  </script>
+
+
+</body>
+</html>

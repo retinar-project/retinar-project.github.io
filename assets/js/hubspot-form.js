@@ -51,6 +51,9 @@
     var inquiryType = readField(formData, 'inquiry_type');
 
     if (inquiryType) metadata.push('Tipo de consulta: ' + inquiryType);
+    var documentTitle = readField(formData, 'document');
+    if (documentTitle) metadata.push('Documento: ' + documentTitle);
+    if (readField(formData, 'contact_requested') === 'yes') metadata.push('Contacto solicitado: sí');
     return message + '\n\n---\n' + metadata.join('\n');
   }
 
@@ -106,14 +109,51 @@
     });
   }
 
+  // Formularios con data-inline-sent (decisión 008): Formspree por fetch y
+  // estado "enviado" en la página; si fetch falla, submit nativo.
+  function sendToFormspree(form) {
+    return window.fetch(form.getAttribute('action'), {
+      method: 'POST',
+      headers: { Accept: 'application/json' },
+      body: new window.FormData(form)
+    }).then(function (response) {
+      if (!response.ok) throw new Error('Formspree respondió con estado ' + response.status);
+    });
+  }
+
+  function markSent(form) {
+    var submitButton = form.querySelector('[type="submit"]');
+    form.removeAttribute('data-hubspot-submitting');
+    if (submitButton) {
+      submitButton.disabled = false;
+      submitButton.removeAttribute('aria-busy');
+    }
+    var event;
+    try {
+      event = new window.CustomEvent('retinar:lead-sent', { bubbles: true });
+    } catch (error) {
+      event = document.createEvent('CustomEvent');
+      event.initCustomEvent('retinar:lead-sent', true, false, null);
+    }
+    form.dispatchEvent(event);
+  }
+
   // El rediseño navega como SPA: el formulario puede aparecer después de cargar
   // la página. La delegación mantiene HubSpot activo también en esos formularios.
   document.addEventListener('submit', function (event) {
     var form = event.target;
     if (!form || !form.matches || !form.matches('[data-lead-form][data-hubspot-portal-id][data-hubspot-form-id]')) return;
 
+    var inline = form.hasAttribute('data-inline-sent');
     var honeypot = form.querySelector('input[name="company"]');
-    if (honeypot && honeypot.value) return;
+    if (honeypot && honeypot.value) {
+      // Un bot completó el campo trampa: no se envía nada.
+      if (inline) {
+        event.preventDefault();
+        markSent(form);
+      }
+      return;
+    }
     if (!form.checkValidity() || form.getAttribute('data-hubspot-submitting') === 'true') return;
 
     event.preventDefault();
@@ -131,7 +171,18 @@
         window.console.warn('No se pudo registrar el lead en HubSpot.', error);
       }
     }).then(function () {
-      nativeSubmit.call(form);
+      if (!inline) {
+        nativeSubmit.call(form);
+        return;
+      }
+      return sendToFormspree(form).then(function () {
+        markSent(form);
+      }, function (error) {
+        if (window.console && typeof window.console.warn === 'function') {
+          window.console.warn('Formspree no respondió por fetch; se envía el formulario.', error);
+        }
+        nativeSubmit.call(form);
+      });
     });
   });
 })();
